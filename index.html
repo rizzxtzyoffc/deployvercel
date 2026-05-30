@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Download Files - Site Rizzxtzyy!</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#0f0f0f;
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      overflow:hidden;
+      color:white;
+    }
+
+    .bg{
+      position:absolute;
+      width:100%;
+      height:100%;
+      background:url('https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop') center/cover;
+      filter:blur(8px) brightness(0.4);
+      transform:scale(1.1);
+    }
+
+    .card{
+      position:relative;
+      width:340px;
+      border-radius:25px;
+      overflow:hidden;
+      backdrop-filter:blur(10px);
+      background:rgba(255,255,255,0.08);
+      box-shadow:0 10px 40px rgba(0,0,0,0.5);
+      animation:fade 1s ease;
+    }
+
+    .top{
+      padding:30px 20px;
+      text-align:center;
+      background:linear-gradient(
+        to bottom,
+        rgba(255,255,255,0.15),
+        rgba(255,255,255,0.05)
+      );
+    }
+
+    .profile{
+      width:90px;
+      height:90px;
+      border-radius:50%;
+      border:4px solid white;
+      object-fit:cover;
+      margin-bottom:12px;
+    }
+
+    .username{
+      font-size:28px;
+      font-weight:bold;
+    }
+
+    .role{
+      opacity:0.8;
+      margin-top:4px;
+    }
+
+    .bottom{
+      background:white;
+      color:black;
+      padding:30px 25px;
+      text-align:center;
+    }
+
+    .title{
+      font-size:32px;
+      font-weight:bold;
+      margin-bottom:10px;
+    }
+
+    .desc{
+      color:#666;
+      font-size:15px;
+      margin-bottom:25px;
+    }
+
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      width:100%;
+      padding:18px;
+      border-radius:50px;
+      background:linear-gradient(to right,#111,#3d2b1f);
+      color:white;
+      text-decoration:none;
+      font-weight:bold;
+      font-size:18px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      transform:scale(1.03);
+    }
+
+    .tutorial{
+      margin-top:25px;
+      font-size:22px;
+      font-weight:bold;
+      text-align:center;
+      text-shadow:0 0 10px black;
+    }
+    
+    .btn i{
+      font-size:20px;
+    }
+    
+    @keyframes fade{
+      from{
+        opacity:0;
+        transform:translateY(20px);
+      }
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg"></div>
+  <div>
+    <div class="card">
+
+      <div class="top">
+        <img class="profile"
+          src="https://files.catbox.moe/2kwytu.jpg">
+
+        <div class="username">@rizzxtzyy</div>
+        <div class="role">Guest</div>
+      </div>
+
+      <div class="bottom">
+        <div class="title">Se7en Script Exploit</div>
+
+        <div class="desc">
+          Se7en Stars - Website Downloads
+        </div>
+
+        <a href="https://www.mediafire.com/file/lw5ayswgbyz374y/-+#Api+-+Bug.zip/file" class="btn">
+        <i class="fa-solid fa-file-zipper"></i>
+          - Download Files
+        </a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
